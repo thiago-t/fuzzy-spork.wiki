@@ -1,1 +1,3 @@
-Welcome to the fuzzy-spork wiki!
+
+**Welcome to the fuzzy-spork wiki!** 
+***
