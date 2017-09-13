@@ -60,4 +60,10 @@ Type the code below in PowerShell.
 |Type '0' in field B| B = 0         |
 | `run`| ERROR |
 
-    
+~> **Test Case 05**
+
+| Action | Expected |
+| ---      | ---       |
+|Type '0' in field A| A = 0        |
+|Type '-10' in field B| B = -10        |
+| `run`| ERROR |    
